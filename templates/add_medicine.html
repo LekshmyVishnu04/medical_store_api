@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block title %}Add Medicine - Medical Store{% endblock %}
+
+{% block content %}
+
+<div class="login-container">
+
+    <div class="login-card">
+
+        <h2>Add Medicine</h2>
+
+        <p>Enter medicine information</p>
+
+        <div id="add-error" class="error-message"></div>
+
+        <div id="add-success" style="color: green; text-align: center;"></div>
+
+        <form id="addMedicineForm">
+
+            <div class="form-group">
+                <label>Medicine Name</label>
+                <input type="text" id="medicine-name" placeholder="Enter medicine name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Description</label>
+                <input type="text" id="medicine-description" placeholder="Enter medicine description">
+            </div>
+
+            <div class="form-group">
+                <label>Available Stock</label>
+                <input type="number" id="available-stock" placeholder="Enter available stock" min="0" required>
+            </div>
+
+            <button type="submit" class="btn">
+                Add Medicine
+            </button>
+
+        </form>
+
+        <div class="form-link">
+            <a href="/medicines-page">Back to Medicines</a>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

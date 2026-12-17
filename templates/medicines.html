@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block title %}Medicines - Medical Store{% endblock %}
+
+{% block content %}
+
+<div class="login-container">
+
+    <div class="login-card" style="width: 850px;">
+
+        <h2>Medicine Management</h2>
+
+        <p>Manage your medicines and available stock</p>
+
+        <div class="form-group">
+            <input type="text" id="search-medicine" placeholder="Search medicine...">
+        </div>
+
+        <div style="margin-bottom: 20px;">
+            <a href="/add-medicine-page" class="btn">
+                Add Medicine
+            </a>
+        </div>
+
+        <div id="medicine-error" class="error-message"></div>
+
+        <table width="100%" cellpadding="10" border="1">
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Medicine Name</th>
+                    <th>Description</th>
+                    <th>Stock</th>
+                    <th>Added At</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="medicine-list">
+            </tbody>
+
+        </table>
+
+        <div class="form-link">
+            <a href="/dashboard">Back to Dashboard</a>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
